@@ -1,0 +1,106 @@
+{
+  "stock": {
+    "espresso": 19,
+    "latte": 15,
+    "cappuccino": 12,
+    "mocha": 8,
+    "masala_tea": 10,
+    "iced_latte": 10,
+    "lemonade": 6,
+    "cheesecake": 5,
+    "brownie": 2
+  },
+  "codes": {
+    "CAFE10": 10,
+    "NEW15": 15,
+    "VIP20": 20
+  },
+  "sales": {
+    "espresso": 1,
+    "brownie": 2
+  },
+  "revenue": 215500,
+  "invoices": [
+    {
+      "id": 1,
+      "customer": "امیرحسین",
+      "table": 2,
+      "date": "2026-12-12",
+      "time": "17:57",
+      "items": [
+        {
+          "name": "espresso",
+          "title": "اسپرسو",
+          "quantity": 1,
+          "unit_price": 60000,
+          "total": 60000
+        }
+      ],
+      "rows": 1,
+      "total_items": 1,
+      "sorted_names": [
+        "اسپرسو"
+      ],
+      "subtotal": 60000,
+      "discount_percent": 0,
+      "base_discount": 0,
+      "lucky_discount": 6000,
+      "discount_amount": 6000,
+      "final_total": 54000,
+      "happy_hour": false,
+      "lucky_pick": "espresso",
+      "free_item": null,
+      "visit": 1,
+      "new_discount_code": null
+    },
+    {
+      "id": 2,
+      "customer": "امیرحسین",
+      "table": 2,
+      "date": "2026-12-12",
+      "time": "17:58",
+      "items": [
+        {
+          "name": "brownie",
+          "title": "براونی",
+          "quantity": 2,
+          "unit_price": 85000,
+          "total": 170000
+        }
+      ],
+      "rows": 1,
+      "total_items": 2,
+      "sorted_names": [
+        "براونی"
+      ],
+      "subtotal": 170000,
+      "discount_percent": 5,
+      "base_discount": 8500,
+      "lucky_discount": 0,
+      "discount_amount": 8500,
+      "final_total": 161500,
+      "happy_hour": false,
+      "lucky_pick": "espresso",
+      "free_item": null,
+      "visit": 2,
+      "new_discount_code": null
+    }
+  ],
+  "customers": [
+    [
+      "امیرحسین",
+      2,
+      "17:57"
+    ],
+    [
+      "امیرحسین",
+      2,
+      "17:58"
+    ]
+  ],
+  "visits": {
+    "امیرحسین": 2
+  },
+  "daily_lucky_pick": "espresso",
+  "lucky_date": "2026-12-12"
+}

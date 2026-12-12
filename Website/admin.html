@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>مدیریت کافه هوشمند</title>
+  <link rel="stylesheet" href="admin.css">
+</head>
+<body>
+  <header><div><small>SMART CAFE</small><h1>پنل مدیریت کافه</h1></div>
+    <nav><a href="/">منوی مشتری</a><button id="logoutButton" hidden>خروج مدیر</button></nav>
+  </header>
+  <main>
+    <p id="message" role="status" aria-live="polite"></p>
+    <section id="loginPanel" class="card login">
+      <h2>ورود مدیر</h2>
+      <p>برای مشاهدهٔ سفارش‌ها، انبار و گزارش فروش وارد شوید.</p>
+      <form id="loginForm">
+        <label for="password">رمز مدیر</label>
+        <input id="password" type="password" autocomplete="current-password" required>
+        <button type="submit">ورود به پنل</button>
+      </form>
+    </section>
+    <div id="dashboard" hidden>
+      <section class="toolbar card">
+        <label for="reportDate">تاریخ سفارش‌ها و گزارش (میلادی)</label>
+        <input id="reportDate" type="date" required>
+        <button id="refreshButton">به‌روزرسانی</button>
+        <span id="updatedAt"></span>
+      </section>
+      <p>اطلاعات با دکمهٔ به‌روزرسانی تازه می‌شود. انبار، موجودی فعلی است؛ گزارش و سفارش‌ها مربوط به تاریخ انتخابی هستند.</p>
+      <section id="summary" class="summary"></section>
+      <section class="card">
+        <h2>سفارش‌های ثبت‌شده</h2>
+        <div id="orders"></div>
+      </section>
+      <section class="card">
+        <h2>موجودی و شارژ انبار</h2>
+        <form id="restockForm" class="toolbar">
+          <label for="product">محصول</label><select id="product" required></select>
+          <label for="quantity">تعداد اضافه‌شونده</label><input id="quantity" type="number" min="1" step="1" required>
+          <button type="submit">افزایش موجودی</button>
+        </form>
+        <div class="table-wrap"><table>
+          <thead><tr><th>محصول</th><th>دسته</th><th>قیمت</th><th>موجودی</th><th>فروش تاریخ انتخابی</th></tr></thead>
+          <tbody id="stockRows"></tbody>
+        </table></div>
+      </section>
+      <section class="card"><h2>گزارش فروش و مشتری‌ها</h2><div id="report"></div></section>
+      <p class="note">اطلاعات در فایل محلی Python/cafe_state.json ذخیره می‌شوند. این برنامه برای ارائه و استفادهٔ محلی است، نه انتشار عمومی روی اینترنت.</p>
+    </div>
+  </main>
+  <script src="admin.js"></script>
+</body>
+</html>

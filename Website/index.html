@@ -1,0 +1,213 @@
+
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#101310">
+  <title>MOOD Café | حال خوب، از اینجا شروع می‌شود</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <div class="page-glow glow-one"></div>
+  <div class="page-glow glow-two"></div>
+
+  <header class="navbar">
+    <a href="#" class="brand">
+      <span class="brand-icon">M.</span>
+      <span>MOOD<span class="brand-light">CAFÉ</span></span>
+    </a>
+
+    <nav class="nav-links">
+      <a href="#home" class="active">خانه</a>
+      <a href="#menu">منو</a>
+      <a href="#about">درباره ما</a>
+      <a href="#contact">ارتباط با ما</a>
+      <a href="/admin">پنل مدیر</a>
+    </nav>
+
+    <button class="cart-button" id="openCart">
+      <span>سبد خرید</span>
+      <span class="cart-count" id="cartCount">۰</span>
+    </button>
+
+    <button class="mobile-menu" id="mobileMenu" aria-label="باز کردن منو">☰</button>
+  </header>
+
+  <main>
+    <section class="hero section-container" id="home">
+      <div class="hero-content">
+        <div class="eyebrow">
+          <span class="status-dot"></span>
+          <span>یک تجربه متفاوت از کافه‌گردی</span>
+        </div>
+
+        <h1>
+          حال خوبت رو
+          <span class="highlight">سفارش بده!</span>
+        </h1>
+
+        <p class="hero-description">
+          از عطر قهوه تازه تا طعم خاص نوشیدنی‌های خنک؛
+          اینجا قراره هر لحظه‌ات یه حال و هوای تازه داشته باشه.
+        </p>
+
+        <div class="hero-actions">
+          <a href="#menu" class="primary-button">مشاهده منو <span>←</span></a>
+          <a href="#about" class="secondary-button">داستان ما</a>
+        </div>
+
+        <div class="hero-stats">
+          <div>
+            <strong>۹</strong>
+            <span>محصول کافه</span>
+          </div>
+          <div class="stat-divider"></div>
+          <div>
+            <strong>۱۰۰٪</strong>
+            <span>تازگی و کیفیت</span>
+          </div>
+          <div class="stat-divider"></div>
+          <div>
+            <strong>MOOD</strong>
+            <span>حال خوب روزانه</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="hero-visual">
+        <div class="hero-orbit orbit-one"></div>
+        <div class="hero-orbit orbit-two"></div>
+        <div class="hero-circle">
+          <div class="coffee-steam steam-one"></div>
+          <div class="coffee-steam steam-two"></div>
+          <div class="coffee-cup">
+            <div class="cup-coffee"></div>
+            <div class="cup-handle"></div>
+            <span class="cup-logo">M.</span>
+          </div>
+        </div>
+        <div class="floating-tag tag-top">☕ Fresh Coffee</div>
+        <div class="floating-tag tag-bottom">✦ Good Vibes Only</div>
+        <div class="hero-star star-one">✳</div>
+        <div class="hero-star star-two">✦</div>
+      </div>
+    </section>
+
+    <section class="ticker">
+      <div class="ticker-track">
+        <span>GOOD COFFEE</span><i>✳</i>
+        <span>GOOD MOOD</span><i>✳</i>
+        <span>FRESH MOMENTS</span><i>✳</i>
+        <span>GOOD COFFEE</span><i>✳</i>
+        <span>GOOD MOOD</span><i>✳</i>
+        <span>FRESH MOMENTS</span><i>✳</i>
+      </div>
+    </section>
+
+    <section class="menu-section section-container" id="menu">
+      <div class="section-heading">
+        <div>
+          <span class="section-kicker">TASTE THE MOOD</span>
+          <h2>منوی <span class="highlight">خوشمزه‌ها</span></h2>
+          <p>انتخاب کن، سفارش بده و از لحظه‌ات لذت ببر.</p>
+        </div>
+        <div class="menu-badge">☕ تازه و باکیفیت</div>
+      </div>
+
+      <div class="menu-toolbar">
+        <div class="category-list" id="categoryList">
+          <button class="category-chip active" data-category="all">همه</button>
+          <button class="category-chip" data-category="coffee">نوشیدنی گرم</button>
+          <button class="category-chip" data-category="cold">نوشیدنی سرد</button>
+          <button class="category-chip" data-category="cake">کیک و دسر</button>
+        </div>
+
+        <div class="search-box">
+          <span>⌕</span>
+          <input type="search" id="searchInput" placeholder="چی دوست داری؟">
+        </div>
+      </div>
+
+      <div class="product-grid" id="productGrid"></div>
+      <p id="dailyOffer" class="demo-note" aria-live="polite"></p>
+    </section>
+
+    <section class="special-section section-container" id="about">
+      <div class="special-card">
+        <div class="special-text">
+          <span class="section-kicker">A LITTLE EXTRA LOVE</span>
+          <h2>زندگی کوتاه‌تر از اونیه که <span>قهوه بد</span> بخوری!</h2>
+          <p>
+            ما توی MOOD به جزئیات اهمیت می‌دیم؛
+            از انتخاب دانه قهوه تا آخرین قطره نوشیدنی.
+            اینجا همه‌چیز برای ساختن یه تجربه خوبه.
+          </p>
+          <a href="#menu" class="primary-button">امتحانش کن <span>←</span></a>
+        </div>
+        <div class="special-art">
+          <div class="special-ring"></div>
+          <div class="special-symbol">M.</div>
+          <span class="special-spark">✳</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="contact-section section-container" id="contact">
+      <div>
+        <span class="section-kicker">STAY IN TOUCH</span>
+        <h2>یه سر به ما بزن!</h2>
+        <p>برای ارتباط با ما، پیشنهادها و انتقادها می‌تونی از این بخش استفاده کنی.</p>
+      </div>
+      <a href="mailto:hello@moodcafe.example" class="secondary-button">ارتباط با ما ↗</a>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <a href="#" class="brand">
+      <span class="brand-icon">M.</span>
+      <span>MOOD<span class="brand-light">CAFÉ</span></span>
+    </a>
+    <p>ساخته شده برای لحظه‌های خوشمزه ☕</p>
+    <span>© 2026 MOOD Café</span>
+  </footer>
+
+  <div class="cart-overlay" id="cartOverlay"></div>
+  <aside class="cart-drawer" id="cartDrawer">
+    <div class="cart-header">
+      <div>
+        <span class="section-kicker">YOUR SELECTION</span>
+        <h3>سبد خرید</h3>
+      </div>
+      <button id="closeCart" class="close-button" aria-label="بستن">×</button>
+    </div>
+
+    <div class="cart-items" id="cartItems">
+      <div class="empty-cart">
+        <span>🛍️</span>
+        <h4>سبدت هنوز خالیه!</h4>
+        <p>یه چیز خوشمزه انتخاب کن.</p>
+      </div>
+    </div>
+
+    <div class="cart-footer">
+      <div class="cart-total">
+        <span>مبلغ قابل پرداخت</span>
+        <strong id="cartTotal">۰ تومان</strong>
+      </div>
+      <button class="primary-button checkout-button" id="checkoutButton">
+        ثبت سفارش <span>←</span>
+      </button>
+      <p class="demo-note">این نسخه نمایشی است و پرداخت واقعی ندارد.</p>
+    </div>
+  </aside>
+
+  <div class="toast" id="toast"></div>
+
+  <script src="app.js"></script>
+</body>
+</html>
