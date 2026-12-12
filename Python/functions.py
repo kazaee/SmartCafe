@@ -1,5 +1,3 @@
-"""منطق سادهٔ کافه؛ این توابع همگی در نسخهٔ وب استفاده می‌شوند."""
-
 import random
 import string
 from datetime import datetime
@@ -89,7 +87,6 @@ def get_discount_percent(total, code):
 
 
 def apply_discount(total, percent=0):
-    # ابتدا مبلغ تخفیف صحیح می‌شود تا خطای اعشاری مبلغ پول ایجاد نشود.
     return total - total * percent // 100
 
 
