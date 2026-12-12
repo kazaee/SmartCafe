@@ -1,4 +1,3 @@
-"""تنها نقطهٔ اجرای برنامه: py api.py"""
 
 import secrets
 import threading
@@ -132,5 +131,4 @@ def restock():
 
 
 if __name__ == "__main__":
-    # برای ارائهٔ محلی؛ حالت debug خاموش است تا اطلاعات ناخواسته بارگذاری مجدد نشوند.
     app.run(host="127.0.0.1", port=5000, debug=False)
