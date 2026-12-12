@@ -1,7 +1,4 @@
 
-# data.py
-# اطلاعات و داده‌های اصلی کافه
-
 titles = {
     "espresso": "اسپرسو", "latte": "لاته", "cappuccino": "کاپوچینو",
     "mocha": "موکا", "masala_tea": "چای ماسالا", "iced_latte": "آیس لاته",
@@ -52,21 +49,16 @@ categories = {
     "brownie": "کیک"
 }
 
-# آمار کل سوابق؛ گزارش هر روز از روی فاکتورهای همان تاریخ ساخته می‌شود.
 sales = {}
 revenue = 0
 invoices = []
 
-# اطلاعات مشتری‌ها
 customers = []
 visits = {}
 
-# رمز مدیر
 admin_password = "1234"
 
-# میزهای مجاز
 tables = (1, 2, 3, 4, 5, 6, 7, 8)
 
-# پیشنهاد روز در شروع برنامه انتخاب و در فایل اطلاعات نگهداری می‌شود.
 daily_lucky_pick = None
 lucky_date = ""
