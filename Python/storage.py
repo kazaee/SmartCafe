@@ -1,5 +1,3 @@
-"""ذخیرهٔ ساده در JSON؛ بدون دیتابیس و کتابخانهٔ اضافه."""
-
 import json
 import random
 from datetime import datetime
