@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f5f6f2">
+  <title>کافه‌کُد | آموزش پروژهٔ کافهٔ هوشمند</title>
+  <link rel="stylesheet" href="learn.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">رفتن به محتوای آموزش</a>
+  <aside class="sidebar" id="sidebar" aria-label="فهرست آموزش">
+    <a class="brand" href="#home"><span class="brand-icon">ک<span>•</span></span><span>کافه‌کُد<small>یادگیری پروژهٔ کافهٔ هوشمند</small></span></a>
+    <div class="course-label"><span class="status-dot"></span> کارگاه کافهٔ هوشمند <span class="version">PYTHON</span></div>
+    <nav class="main-nav" aria-label="بخش‌های اصلی">
+      <a href="#home" data-nav="home"><span class="nav-icon">⌂</span> میز مطالعه <span class="nav-arrow">←</span></a>
+      <a href="#functions" data-nav="functions"><span class="nav-icon">⌘</span> کالبدشکافی کد <span class="nav-count" id="functionCount">۲۷</span></a>
+      <a href="#lab" data-nav="lab"><span class="nav-icon">◈</span> آزمایشگاه سفارش</a>
+      <a href="#quiz" data-nav="quiz"><span class="nav-icon">✓</span> خودت را بسنج</a>
+      <a href="#review" data-nav="review"><span class="nav-icon">☆</span> مرور و یادداشت‌ها</a>
+    </nav>
+    <div class="nav-section-title">مسیر یادگیری <span>قدم‌به‌قدم</span></div>
+    <nav id="chapterNav" class="chapter-nav" aria-label="فصل‌های آموزشی"></nav>
+    <div class="sidebar-bottom">
+      <div class="progress-title"><span>پیشرفت مطالعهٔ تو</span><strong id="progressText">۰٪</strong></div>
+      <div class="progress-track"><span id="progressBar"></span></div>
+      <p id="progressCaption">از اولین فصل شروع کن؛ آرام و پیوسته.</p>
+      <a href="#chapter/4" class="practice-link">یادگیری با تمرین <strong>شروع تمرین ←</strong></a>
+    </div>
+  </aside>
+  <div class="page-shell">
+    <header class="topbar">
+      <div class="topbar-start"><button class="icon-button menu-toggle" id="menuToggle" aria-label="بازکردن فهرست" aria-expanded="false">☰</button><div class="breadcrumb"><span>آموزش پروژه</span><span>/</span><strong id="breadcrumb">میز مطالعه</strong></div></div>
+      <div class="topbar-actions"><button id="searchButton" class="search-trigger"><span>⌕</span> جست‌وجو در آموزش <kbd>/</kbd></button><button id="themeButton" class="icon-button" aria-label="تغییر حالت روشن و تیره">◐</button><span class="offline-badge"><span></span>بدون نیاز به اینترنت</span></div>
+    </header>
+    <main id="main" tabindex="-1"></main>
+    <footer class="site-footer"><span>با فهمیدن یاد بگیر، نه با حفظ‌کردن.</span><span>کافهٔ هوشمند <span class="footer-dot">•</span> راهنمای یادگیری پروژه</span></footer>
+  </div>
+  <div class="mobile-backdrop" id="mobileBackdrop" hidden></div>
+  <dialog id="searchDialog" aria-labelledby="searchTitle">
+    <div class="dialog-heading"><h2 id="searchTitle">دنبال چه چیزی می‌گردی؟</h2><button class="icon-button" id="closeSearch" aria-label="بستن جست‌وجو">×</button></div>
+    <label class="search-field"><span>⌕</span><input id="searchInput" placeholder="مثلاً تخفیف، تاپل یا calculate_total" autocomplete="off"></label>
+    <div id="searchResults" class="search-results"><p>در فصل‌ها و تمام توابع پایتون جست‌وجو کن.</p></div>
+    <div class="dialog-footer">برای بستن <kbd>Esc</kbd> را بزن.</div>
+  </dialog>
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+  <script src="content.js"></script>
+  <script src="learn.js"></script>
+</body>
+</html>
